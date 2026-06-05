@@ -1,0 +1,12 @@
+# Full copyrighted source works — NOT redistributed on the public site.
+# (They are only the local inputs the extraction scripts read.)
+Sugar Changed the World - Official.pdf
+Sugar Primary Sources Deck.pdf
+*.pdf
+
+# OS / editor / tooling
+.DS_Store
+**/.DS_Store
+.claude/
+__pycache__/
+*.pyc

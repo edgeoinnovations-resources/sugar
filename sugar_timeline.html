@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sugar Changed the World — Primary Source Timeline</title>
+<link rel="stylesheet" href="timeline.css">
+<style> html, body { margin: 0; height: 100%; } </style>
+</head>
+<body>
+<div class="timeline-app">
+  <header>
+    <h1>Sugar Changed the World — Primary Source Timeline</h1>
+    <p>Each marker is a primary source from the book, placed at <em>when it happened or was written</em>. Click any marker to open the source. <span class="hint">Drag the band to pan; use the slider to zoom.</span></p>
+    <div class="controls">
+      <label>Zoom <input id="zoom" type="range" min="1" max="28" value="3"></label>
+      <div class="legend" id="legend"></div>
+    </div>
+  </header>
+  <div id="scroller"><div id="canvas"></div></div>
+</div>
+
+<div id="scrim"></div>
+<div id="bubble" role="dialog" aria-modal="true" aria-labelledby="bubble-title">
+  <button class="close" id="bubble-close" aria-label="Close">&times;</button>
+  <div id="bubble-content"></div>
+</div>
+
+<script src="sugar_timeline.data.js"></script>
+<script src="timeline.js"></script>
+</body>
+</html>

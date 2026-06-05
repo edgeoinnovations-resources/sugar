@@ -1,0 +1,206 @@
+{
+  "dateTimeFormat": "Gregorian",
+  "wikiURL": "",
+  "wikiSection": "",
+  "events": [
+    {
+      "start": "1000 BC",
+      "title": "Atharva Veda — 'Asuri-Kalpa' sugar ritual",
+      "description": "<p>Ancient Sanskrit ritual text describing a witchcraft practice using sugar — among the earliest written references to sugar.</p><blockquote class=\"source\">[The Atharva Veda] tells of growing a circle of sugar cane as a kind of sweet protection for a lover… To worship and request help from Durga, the most important goddess, you lie down and face a three-cornered fire pot. Then, as you speak the sacred words, you place your offerings in the fire.</blockquote><p class=\"attr\">&mdash; Atharva Veda / Asuri-Kalpa ritual, as rendered in the book, p. 12 (after Magoun, 1889)</p><p class=\"src-meta\">c. 1000 BCE &middot; Book p. 12 &middot; Source: Magoun (1889), Am. J. of Philology 10:2:165–97</p>",
+      "durationEvent": false,
+      "image": "images/atharva-veda.jpg",
+      "link": "http://www.hindutempleofmichiana.org/Durga2.jpg"
+    },
+    {
+      "start": "325 BC",
+      "title": "Nearchus reports sugar cane in India",
+      "description": "<p>Report by Alexander the Great's admiral Nearchus describing 'reeds that make honey without bees' — sugar cane. Survives only as quoted by later writers (Strabo, Pliny).</p><blockquote class=\"source\">He too found the “reeds” that “produce honey, although there are no bees.”</blockquote><p class=\"attr\">&mdash; Nearchus (c. 325 BCE), as reported by Strabo — rendered in the book, p. 10</p><p class=\"src-meta\">325 BCE &middot; Book p. 9 &middot; Source: Humphrey, Oleson &amp; Sherwood (1998), p. 165</p>",
+      "durationEvent": false,
+      "image": "images/nearchus.jpg"
+    },
+    {
+      "start": "29 BC",
+      "title": "Virgil, Georgics, Book IV",
+      "description": "<p>Roman poem on bees and honey — the pre-sugar sweetener world of the classical Mediterranean.</p><blockquote class=\"source\">Some say that unto bees a share is given<br>Of the Divine Intelligence…</blockquote><p class=\"attr\">&mdash; Virgil, Georgics, Book IV (29 BCE) — as quoted in the book, p. 7</p><p class=\"src-meta\">29 BCE &middot; Book p. 7 &middot; Source: Virgil, Georgics, Book IV (29 BCE)</p>",
+      "durationEvent": false,
+      "image": "images/virgil-georgics.jpg",
+      "link": "http://www.piney.com/Georgics.IV.html"
+    },
+    {
+      "start": "18",
+      "title": "Strabo, Geography, Book XV (On India)",
+      "description": "<p>Greek geographer's account of India, transmitting Nearchus' description of sugar cane.</p><blockquote class=\"source\">He states also concerning the reeds, that they produce honey, although there are no bees; and in fact that there is a fruit-bearing tree from the fruit of which honey is compounded, but that those who eat the fruit raw become intoxicated.</blockquote><p class=\"attr\">&mdash; Strabo, Geography 15.1.20 (trans. Hamilton &amp; Falconer); Fordham Ancient History Sourcebook</p><p class=\"src-meta\">early 1st c. AD (c. AD 18) &middot; Book p. 9 &middot; Source: Strabo, Geography, Book XV (c. 7 BCE–AD 23)</p>",
+      "durationEvent": false,
+      "image": "images/strabo-geography.jpg",
+      "link": "https://sourcebooks.fordham.edu/ancient/strabo-geog-book15-india.html"
+    },
+    {
+      "start": "77",
+      "title": "Pliny the Elder, Natural History",
+      "description": "<p>Roman encyclopedia describing sugar ('saccharon') as a rare medicinal substance from India and Arabia.</p><blockquote class=\"source\">Arabia, too, produces sugar; but that of India is the most esteemed. This substance is a kind of honey, which collects in reeds, white, like gum, and brittle to the teeth… It is used only as a medicine.</blockquote><p class=\"attr\">&mdash; Pliny the Elder, Natural History 12.17 (trans. Bostock &amp; Riley, public domain)</p><p class=\"src-meta\">AD 77 &middot; Book p. 9 &middot; Source: Pliny the Elder, Natural History (AD 77)</p>",
+      "durationEvent": false
+    },
+    {
+      "start": "1300",
+      "title": "Marco Polo, The Travels",
+      "description": "<p>13th–14th c. travel account describing sugar production in China.</p><blockquote class=\"source\">[Marco Polo] noted that while the Chinese had known how to grow cane and produce brown sugar for over a thousand years, it was “certain Egyptians at the Khan’s court” who explained how to make the dazzling white sugar.</blockquote><p class=\"attr\">&mdash; Marco Polo, The Travels (trans. Latham, p. 233) — quoted in the book, p. 18</p><p class=\"src-meta\">c. 1300 &middot; Book p. 18 &middot; Source: The Travels of Marco Polo, trans. Latham (Penguin, 1958), p. 233</p>",
+      "durationEvent": false
+    },
+    {
+      "start": "1309",
+      "title": "Jean de Joinville on King Louis IX",
+      "description": "<p>Biographer of King Louis IX of France references sugar — a luxury/medicine of the medieval European court.</p><blockquote class=\"source\">[The spices come from the Garden of Eden, where] people “cast their nets outspread into the river, at night; and when morning comes, they find in their nets such goods as … ginger, rhubarb, wood of aloes, and cinnamon.”</blockquote><p class=\"attr\">&mdash; Jean de Joinville (c. 1309) — quoted in the book, p. 23</p><p class=\"src-meta\">c. 1309 &middot; Book p. 23 &middot; Source: Quoted in Paul Freedman, Out of the East (Yale, 2008), p. 89</p>",
+      "durationEvent": false,
+      "image": "images/joinville-louis-ix.jpg"
+    },
+    {
+      "start": "1588",
+      "title": "Tabernaemontanus — 'Nice white sugar'",
+      "description": "<p>16th-c. physician's praise of refined white sugar — sugar entering Europe as medicine and luxury.</p><blockquote class=\"source\">Nice white sugar … when taken moderately cleans the blood, strengthens body and mind, especially chest, lungs and throat. [But it] makes the teeth blunt and makes them decay.</blockquote><p class=\"attr\">&mdash; A physician writing in the 1500s (Tabernaemontanus) — quoted in the book, p. 23</p><p class=\"src-meta\">c. 1588 &middot; Book p. 23 &middot; Source: Quoted in Feltoe, Redpath (1991)</p>",
+      "durationEvent": false,
+      "image": "images/tabernaemontanus.jpg"
+    },
+    {
+      "start": "1615",
+      "title": "Wickham's letter on tea",
+      "description": "<p>Early English East India Company letter mentioning tea — often cited as the first English reference to it (the drink sugar would sweeten).</p><blockquote class=\"source\">In 1615, Mr. Wickham, an Englishman, wrote to Mr. Eaton … asking if he would be so kind as to buy him “a pot of the best sort of chaw.”</blockquote><p class=\"attr\">&mdash; Richard Wickham’s letter, 1615 (first European mention of tea) — quoted in the book, pp. 64–65</p><p class=\"src-meta\">1615 &middot; Book p. 64 &middot; Source: Quoted in Wild, The East India Company (2000), p. 31</p>",
+      "durationEvent": false,
+      "image": "images/wickham-tea-letter.jpg",
+      "link": "https://collections.vam.ac.uk/item/O56103"
+    },
+    {
+      "start": "1731",
+      "title": "Diary of a French officer on the slave ship Diligent",
+      "description": "<p>Eyewitness diary of a slaving voyage — a firsthand record of the transatlantic trade that fed the sugar plantations.</p><blockquote class=\"source\">With the help of God, we are undertaking to go from Vannes, whence we were outfitted, to the coast of Guinea in the ship Diligent… and from thence to Martinique to sell our blacks and make our return to Vannes.</blockquote><p class=\"attr\">&mdash; Robert Durand, journal of the slave ship Diligent, 1731 (opening entry; in Harms, The Diligent)</p><p class=\"src-meta\">1731 &middot; Book p. 37 sidebar, pp. 71+ &middot; Source: Robert Harms, The Diligent (2002)</p>",
+      "durationEvent": false
+    },
+    {
+      "start": "1750",
+      "title": "Thomas Thistlewood's diary",
+      "description": "<p>Diary of a brutal Jamaican overseer/planter — an unflinching daily record of plantation slavery.</p><blockquote class=\"source\">[He] gagged him; locked his hands together; rubbed him with molasses &amp; exposed him naked to the flies all day, and to the mosquitoes all night.</blockquote><p class=\"attr\">&mdash; Thomas Thistlewood’s diary — quoted in the book, p. 59</p><p class=\"src-meta\">1750–1786 &middot; Book pp. 57–59 &middot; Source: Lincolnshire Archives; Burnard (2004); Hall (1999)</p>",
+      "durationEvent": true,
+      "end": "1786",
+      "image": "images/thistlewood-diary.jpg"
+    },
+    {
+      "start": "1752",
+      "title": "Landon Carter's diary",
+      "description": "<p>Diary of a wealthy Virginia planter — a North American counterpoint to Thistlewood's Jamaica.</p><blockquote class=\"source\">Last night after going to bed, Moses, my son’s man, Joe, Billy, Postillion John, Mulatto Peter, Tom, Panticove, Manuel and Lancaster Sam, ran away, to be sure, to Ld. Dunmore.</blockquote><p class=\"attr\">&mdash; Landon Carter’s diary, 26 June 1776 (The Diary of Colonel Landon Carter of Sabine Hall)</p><p class=\"src-meta\">1752–1778 &middot; Book p. 57 &middot; Source: Via Ira Berlin, The Nation (Nov. 2004)</p>",
+      "durationEvent": true,
+      "end": "1778"
+    },
+    {
+      "start": "1756",
+      "title": "Olaudah Equiano, The Interesting Narrative",
+      "description": "<p>Autobiography of a formerly enslaved African; the book quotes his account of capture, the Middle Passage, and plantation overseers. Anchored to the events (~1756); written/published 1789.</p><blockquote class=\"source\">We were conducted immediately to the merchant’s yard, where we were all pent up together, like so many sheep in a fold… On a signal given (as the beat of a drum), the buyers rush at once into the yard where the slaves are confined, and make choice of that parcel that they like best.</blockquote><p class=\"attr\">&mdash; Olaudah Equiano, The Interesting Narrative (1789) — quoted in the book, p. 36</p><p class=\"src-meta\">Middle Passage c. 1756 (narrative published 1789) &middot; Book pp. 35, 36, 57, 61 &middot; Source: First pub. 1789; ed. in Barksdale &amp; Kinnamon (1972)</p>",
+      "durationEvent": false,
+      "image": "images/equiano-narrative.jpg"
+    },
+    {
+      "start": "1776",
+      "title": "'At our tables…' — Jamaican slave insurrection scare",
+      "description": "<p>Contemporary account of a slave-insurrection scare in Jamaica, the same year as American independence.</p><blockquote class=\"source\">At our tables (where … every Person has his own waiting man behind him) we have I am afraid been too careless of Expressions, especially when the topic of American rebellion has been … brandished with strains of Virtuous Heroism.</blockquote><p class=\"attr\">&mdash; Rev. John Lindsay, Jamaica, 1776 — quoted in the book, p. 86</p><p class=\"src-meta\">1776 &middot; Book p. 86 &middot; Source: Sheridan, in Dubois &amp; Scott (2010), p. 36</p>",
+      "durationEvent": false
+    },
+    {
+      "start": "Aug 26 1789",
+      "title": "Declaration of the Rights of Man — 'Men are born…'",
+      "description": "<p>French Revolutionary document declaring men born free and equal — language that abolitionists and the enslaved turned against slavery.</p><blockquote class=\"source\">Men are born and remain free and equal in rights.<br>[… and yet] property is an inviolable and sacred right.</blockquote><p class=\"attr\">&mdash; Declaration of the Rights of Man and of the Citizen, August 1789 — quoted in the book, p. 81</p><p class=\"src-meta\">26 August 1789 &middot; Book pp. 80–81 &middot; Source: Via Banfield, ROM, p. 52</p>",
+      "durationEvent": false,
+      "image": "images/declaration-rights-of-man.jpg"
+    },
+    {
+      "start": "1791",
+      "title": "Abolition writings & anti-sugar boycott texts",
+      "description": "<p>Abolitionist writings and boycott propaganda urging consumers to refuse slave-grown sugar ('A thought', 'In the day-time', 'FREEMEN').</p><blockquote class=\"source\">A thought came into my mind, that if the contents of the Essay were true, it was time some person should see these calamities to their end… In the day-time I was uneasy. In the night I had little rest. I sometimes never closed my eye-lids for grief.</blockquote><p class=\"attr\">&mdash; Thomas Clarkson — quoted in the book, pp. 77–78</p><p class=\"src-meta\">1791–1792 (movement 1787–1807) &middot; Book pp. 77–78 &middot; Source: Via Hochschild, Bury the Chains (2005), pp. 88–89, 192–95</p>",
+      "durationEvent": true,
+      "end": "1792",
+      "image": "images/abolition-sugar-boycott.jpg"
+    },
+    {
+      "start": "1791",
+      "title": "Haitian Revolution — eyewitness accounts",
+      "description": "<p>Contemporary accounts of the slave revolution that destroyed the world's richest sugar colony and created Haiti ('a rain of fire', 'We are fighting').</p><blockquote class=\"source\">[The commanders swore to rise up] “and listen to the voice of liberty which speaks in the hearts of all of us.”<br><br>Toussaint Louverture: “We are fighting that liberty — that most precious of all earthly possessions — may not perish.”</blockquote><p class=\"attr\">&mdash; Alligator Woods oath (14 Aug 1791) &amp; Toussaint Louverture — quoted in the book, pp. 83, 87</p><p class=\"src-meta\">1791–1804 &middot; Book pp. 83, 86–87 &middot; Source: Via Hochschild, Bury the Chains (2005), pp. 257, 268, 271, 278</p>",
+      "durationEvent": true,
+      "end": "1804",
+      "image": "images/haitian-revolution.jpg"
+    },
+    {
+      "start": "1600",
+      "title": "Bomba — Afro–Puerto Rican song/dance",
+      "description": "<p>Afro–Puerto Rican musical tradition rooted in the experience of sugar slavery (Puerto Rican slavery abolished 1873).</p><blockquote class=\"source\">♪ Aural source — no lyric. Bomba is a wordless conversation in rhythm: a woman dances and the drummers “speak” back in their beats, following her movements. Hear recordings at sugarchangedtheworld.com.</blockquote><p class=\"attr\">&mdash; Afro–Puerto Rican drum-and-dance tradition of the sugar workers — book, p. 54</p><p class=\"src-meta\">slavery era, c. 1600s–1873 &middot; Book p. 54 &middot; Source: Per Dr. Rachel Mattson; Nat. Geographic World Music</p>",
+      "durationEvent": true,
+      "end": "1873",
+      "image": "images/bomba.jpg"
+    },
+    {
+      "start": "1700",
+      "title": "'Drums of Defiance' — Jamaican Maroon music",
+      "description": "<p>Music from surviving Jamaican Maroon communities — descendants of those who escaped sugar slavery and won autonomy.</p><blockquote class=\"source\">♪ Aural source — no lyric. Drumming recorded in surviving Jamaican Maroon communities, descendants of those who escaped sugar slavery. Overseers feared such drums carried messages of rebellion. Listen via Smithsonian Folkways.</blockquote><p class=\"attr\">&mdash; Jamaican Maroon drumming — “Drums of Defiance,” Smithsonian Folkways — book, p. 86</p><p class=\"src-meta\">Maroon culture, 18th c. (modern recording) &middot; Book p. 86 &middot; Source: Smithsonian Folkways</p>",
+      "durationEvent": true,
+      "end": "1800",
+      "image": "images/drums-of-defiance.jpg",
+      "link": "https://folkways.si.edu"
+    },
+    {
+      "start": "1700",
+      "title": "Sugar-slavery song (Barrett family plantations)",
+      "description": "<p>A song tied to the Jamaican sugar plantations of the Barrett family (the family of poet Elizabeth Barrett Browning).</p><blockquote class=\"source\">One, two, tree,<br>All de same;<br>Black, white, brown,<br>All de same;<br>All de same.<br>One, two, tree,<br>All de same!</blockquote><p class=\"attr\">&mdash; Song sung by enslaved people in Jamaica, c. 1790s (J. Marks, The Family of the Barrett) — book, p. 84</p><p class=\"src-meta\">18th–early 19th c. &middot; Book p. 84 &middot; Source: Marks, The Family of the Barrett (1938), p. 268</p>",
+      "durationEvent": true,
+      "end": "1840"
+    },
+    {
+      "start": "1800",
+      "title": "Rumba — Afro-Cuban song",
+      "description": "<p>Afro-Cuban musical form linked to the world of sugar slavery on Cuba's plantations.</p><blockquote class=\"source\">The boss does not want me to play the drum.</blockquote><p class=\"attr\">&mdash; Afro-Cuban rumba lyric — quoted in the book, p. 54</p><p class=\"src-meta\">19th c. &middot; Book p. 54 &middot; Source: Per Prof. Ben Lapidus</p>",
+      "durationEvent": true,
+      "end": "1899",
+      "image": "images/rumba.jpg"
+    },
+    {
+      "start": "1850",
+      "title": "WPA ex-slave narratives — Ellen Betts & Ceceil George",
+      "description": "<p>Recollections of formerly enslaved people on Louisiana sugar plantations, recorded in the 1930s. Placed at the era recalled; see 'created' for the recording date.</p><blockquote class=\"source\">Ellen Betts: “Hour in, hour out, them sugar cane fields sure stretch from one end of the earth to the other.”<br><br>Ceceil George: “I come up in hard times — slavery times… Everybody worked, young an’ ole’, if you could carry two or three sugar cane you worked. Sunday, Monday, it all de same… it like a heathen part o’ de country.”</blockquote><p class=\"attr\">&mdash; Ellen Betts &amp; Ceceil George, WPA ex-slave narratives (recorded 1930s) — book, p. 92</p><p class=\"src-meta\">Antebellum slavery recalled (interviews recorded 1936–38) &middot; Book p. 92 &middot; Source: Botkin, Lay My Burden Down (1945); LoC WPA collection</p>",
+      "durationEvent": true,
+      "end": "1865",
+      "image": "images/wpa-ex-slave-narratives.jpg",
+      "link": "https://www.loc.gov/collections/slave-narratives-from-the-federal-writers-project-1936-to-1938/"
+    },
+    {
+      "start": "1845",
+      "title": "East Indian indentured workers' testimony (incl. 'Bharath')",
+      "description": "<p>Personal/oral testimony of indentured Indian workers who replaced enslaved labor on sugar estates after abolition.</p><blockquote class=\"source\">“E no tell e I go chinedad you know … e no tell e no come back, e no greet mumma ladder again.”<br>(“He did not tell me I was going to Trinidad, you know. He didn’t tell me I would never come back, or never see my mother and father again.”)</blockquote><p class=\"attr\">&mdash; Bharath, indentured worker bound for Trinidad — book, p. 106</p><p class=\"src-meta\">indenture era 1845–1917 &middot; Book p. 106 &middot; Source: Mahabir, The Still Cry (1985)</p>",
+      "durationEvent": true,
+      "end": "1917",
+      "image": "images/indian-indenture-testimony.jpg"
+    },
+    {
+      "start": "1845",
+      "title": "Indian indenture song (museum exhibit)",
+      "description": "<p>A song of the Indian diaspora, copied by the author from a museum exhibit on indentured migration.</p><blockquote class=\"source\">SHIP BROTHERS<br>Listen my dear, listen<br>Come along with me<br>I will get you a good job<br>Will make you meth [rich], sardar [boss], sahib [master]<br>Come, I am taking you to a country named Sitiram<br>This country is by the side of Calcutta<br>There are mines of gold<br>There you will get food in utensils of gold</blockquote><p class=\"attr\">&mdash; “Ship Brothers” (jahaji-bhai) indenture song — book, p. 108</p><p class=\"src-meta\">indenture era 1845–1917 &middot; Book p. 108 &middot; Source: Museum of the Development of Man, Allahabad</p>",
+      "durationEvent": true,
+      "end": "1917"
+    },
+    {
+      "start": "1885",
+      "title": "Holehole bushi — Japanese Hawaii cane work songs",
+      "description": "<p>Work songs of Japanese immigrant laborers on Hawaii's sugar plantations (Japanese labor migration began 1885).</p><blockquote class=\"source\">Earthquakes and thunder<br>Do not scare me<br>But a sound from the overseer<br>Leaves me quaking<br><br>Hawaii, Hawaii<br>I came seeking the dream<br>But my tears now flow<br>In the canefields<br><br>My husband cuts the cane<br>I carry the stalks from the field<br>Together, the two of us<br>We get by</blockquote><p class=\"attr\">&mdash; Holehole bushi, Japanese cane workers in Hawaii (trans. Dr. Franklin Odo) — book, p. 98</p><p class=\"src-meta\">c. 1885–1924 &middot; Book p. 98 &middot; Source: Trans. Franklin Odo; Urata, Voices from the Canefields</p>",
+      "durationEvent": true,
+      "end": "1924",
+      "image": "images/holehole-bushi.jpg"
+    },
+    {
+      "start": "Apr 5 1887",
+      "title": "Lord Acton — 'Power tends to corrupt…'",
+      "description": "<p>The famous aphorism, used by the authors to reflect on planters' absolute power over the enslaved.</p><blockquote class=\"source\">Power tends to corrupt, and absolute power corrupts absolutely.</blockquote><p class=\"attr\">&mdash; Lord Acton, letter to Bishop Creighton, 1887 — quoted in the book, p. 61</p><p class=\"src-meta\">1887 &middot; Book p. 61 &middot; Source: Acton–Creighton correspondence, 5 Apr 1887</p>",
+      "durationEvent": false
+    },
+    {
+      "start": "1894",
+      "title": "Bechu's testimony, British Guiana",
+      "description": "<p>Words of an Indian indentured worker turned labor activist who publicly testified against conditions on British Guiana's sugar estates.</p><blockquote class=\"source\">There are lots of indentured men who work by time and have drivers at their backs all day long. [Yet even then, they] do not earn [the amount specified in their contracts].</blockquote><p class=\"attr\">&mdash; Bechu, letters &amp; testimony, British Guiana, 1896–97 — book, p. 112</p><p class=\"src-meta\">1894–1901 &middot; Book p. 112 &middot; Source: Seecharan, Bechu (1999)</p>",
+      "durationEvent": true,
+      "end": "1901"
+    }
+  ]
+}
